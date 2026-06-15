@@ -1,0 +1,148 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    overflow-x: hidden;
+}
+
+
+/* ================= HEADER ================= */
+.INICIO_1{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    background:#0f0f19;
+    position: fixed;
+    z-index: 1;
+    width:100%;
+}
+
+.INICIO_1 img{
+    height:50px;
+}
+
+.INICIO_1 nav{
+    display:flex;
+    gap:35px;
+}
+.INICIO_1 a,
+.btn-productos{
+    text-decoration:none;
+    background:none;
+    border:none;
+    font-weight: bold;
+    color:white;
+    font-size:18px;
+    font-family:Arial, Helvetica, sans-serif;
+    transition:.3s;
+}
+.INICIO_1 a:hover,
+.btn-productos:hover,
+#menu-productos a:hover{
+    color:#00ccff;
+    text-shadow:0 0 10px #00ccff, 0 0 20px #00ccff;
+}
+
+.contenedor-productos{
+    position:relative;
+}
+
+#menu-productos{
+    display:none;
+    position:absolute;
+    background:#1a1a2e;
+    border-radius:8px;
+    padding:6px;
+    width:130px;
+}
+
+#menu-productos a{
+    display:block;
+    padding:10px 14px;
+    border-radius:6px;
+    font-size:15px;
+}
+
+#menu-productos a:hover{
+    background:#69686811;
+}
+/* ================= PORTADA ================= */
+.PortadaImg{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.GamaBaja{
+    font-size: 32px;
+    background-color: black;
+    color:#00AEEF;
+    padding: 15px 60px;
+}
+/* Espaciado para separar cada sección completa (Gama Baja, Media, Alta) */
+.tarjeta-audifono img {
+    width: 100%; /* El ancho que movimos del HTML */
+    border-bottom: 2px solid #333333;
+}
+
+/* ================= PIE DE PAGINA ================= */
+.footer{
+    background:#0a0a14;
+    padding:60px 20px 20px;
+}
+
+.footer img{
+    height:55px;
+    margin-bottom:12px;
+}
+
+.footer p{
+    color:#aaa;
+    font-size:14px;
+}
+
+.linea{
+    height:1px;
+    background:#00b7ff;
+    margin:30px 0;
+}
+
+.contenido{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    text-align:center;
+}
+
+.contenido div{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.contenido h3{
+    color:#00ccff;
+    font-size:16px;
+}
+
+.contenido a{
+    color:#ccc;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.contenido a:hover{
+    color:#00ccff;
+    transform:translateX(4px);
+}
+
+.bottom{
+    text-align:center;
+    color:#555;
+    margin-top:10px;
+}

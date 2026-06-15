@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVEDADES</title>
+    <link rel="stylesheet" href="LAPTOPS_1.css">
+    <link rel="shortcut icon" href="/INICIO/IMAGENES_INICIO/ICONO_NEXOTECH.png" type="image/x-icon">
+</head>
+<body>
+    <!-- ================= HEADER ================= -->
+    <!-- ================= HEADER ================= -->
+    <header class="INICIO_1">
+        <a href="#PORTADA">
+            <img src="../INICIO/IMAGENES_INICIO/NEXOTECH.png" alt="">
+        </a>
+        <nav>
+            <a href="../INICIO/INICIO_1.html">INICIO</a>
+            <!-- Contenedor de PRODUCTOS -->
+            <div class="contenedor-productos">
+                <button class="btn-productos" onclick="abrirMenu()">PRODUCTOS ▾</button>    
+                <!-- MENU -->
+                <div id="menu-productos">
+                    <a href="../CELULARES/CELULARES_1.html"> Celulares</a>
+                    <a href="../TABLETS/TABLETS_1.html"> Tablets</a>
+                    <a href="../LAPTOS/LAPTOPS_1.html"> Laptops</a>
+                    <a href="../AUDIFONOS/AUDIFONOS_1.html"> Audifonos</a>
+                </div>
+            </div>
+            <a href="../NOVEDADES/NOVEDADES_1.html">NOVEDADES</a>
+            <a href="../DESARROLLADORES/DESARROLLADORES_1.html">DESARROLLADORES</a>
+        </nav>
+    </header>
+        <!-- ================= PIE DE PAGINA ================= -->
+    <footer class="footer">
+        <center>
+            <img src="IMAGENES_INICIO/NEXOTECH.png" alt="">
+            <p>Tu guía de tecnología para estudio, gaming y trabajo.</p>
+        </center>
+        <div class="linea"></div>
+        <div class="contenido">
+            <div>
+                <h3>🌐 Redes sociales</h3>
+                <a href="https://www.facebook.com/rodrigorexelmatador?locale=es_LA"target="_blank">Facebook</a>
+                <a href="https://www.instagram.com/rodrigoe.rc/" target="_blank">Instagram</a>
+                <a href="https://www.tiktok.com/@rodri.roj" target="_blank">TikTok</a>
+                <a href="https://www.youtube.com/@MrBeast" target="_blank">YouTube</a>
+            </div>
+            <div>
+                <h3>📧 Contacto</h3>
+                <p>contacto@nexotech.com</p>
+            </div>
+            <div>
+                <h3>🏢 Empresas</h3>
+                <a href="https://about.google/intl/es_ALL/" target="_blank">Google</a>
+                <a href="https://www.microsoft.com/es-pa" target="_blank">Microsoft</a>
+                <a href="https://www.vivo.com/pe/products/v70-fe?utm_source=Search&utm_medium=Google&utm_campaign=LAunch&utm_content=Category&utm_term=CPC&gad_source=1&gad_campaignid=23866121519&gbraid=0AAAAA-m90s2fIbW6jWeqV_pVLcZHrxxxq&gclid=Cj0KCQjwlqTRBhCBARIsANrkrxi6-5m-DiqogZDKPVpDzJnZmCPEwbJk3QyXXhS1vPyWDpYK2Y2ZevUaAufvEALw_wcB" target="_blank">Vivo</a>
+                <a href="https://www.infotec.com.pe/?srsltid=AfmBOopvdTg4DB33_8rX3BCrVsYY_Mblw-uVDEo5NECeLiRht3l9uGQ4" target="_blank">Grupo Infotec</a>
+            </div>
+        </div>
+        <div class="linea"></div>
+        <p class="bottom">
+            © 2026 NEXOTECH — Todos los derechos reservados
+        </p>
+    </footer>
+    <script>
+        function abrirMenu() {
+            var menu = document.getElementById("menu-productos");
+
+              if (menu.style.display === "block") {
+                  menu.style.display = "none";
+              }   else {
+                  menu.style.display = "block";
+                  }
+        }
+    </script>
+</body>
+</html>

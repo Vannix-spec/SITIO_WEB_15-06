@@ -1,0 +1,323 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    overflow-x: hidden;
+    background-color: rgb(0, 8, 255);
+}
+/* ================= HEADER ================= */
+.INICIO_1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background-color: #0f0f19;
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+}
+.INICIO_1 img {
+    height: 50px;
+}
+.INICIO_1 nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.INICIO_1 nav > a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.INICIO_1 nav > a:hover {
+    color: #00ccff;
+    text-shadow: 0 0 10px #00ccff, 0 0 20px #00ccff;
+}
+
+/* ---- BOTON PRODUCTOS ---- */
+.contenedor-productos {
+    position: relative;
+}
+.btn-productos {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+}
+.btn-productos:hover {
+    color: #00ccff;
+    text-shadow: 0 0 10px #00ccff, 0 0 20px #00ccff;
+}
+
+#menu-productos {
+    display: none;
+    position: absolute;
+    top: 35px;
+    left: 0;
+    background: #1a1a2e;
+    border: 1px solid #00ccff44;
+    border-radius: 8px;
+    padding: 6px;
+    min-width: 160px;
+    box-shadow: 0 0 20px #00ccff22;
+    z-index: 9999;
+}
+#menu-productos a {
+    display: block;
+    padding: 10px 14px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+#menu-productos a:hover {
+    color: #00ccff;
+    background: #00ccff11;
+    text-shadow: 0 0 10px #00ccff, 0 0 20px #00ccff;
+}
+
+
+
+
+/* ================= PORTADA ================= */
+.PORTADA_DESARROLLADORES{  
+    height: 900px;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.6)),
+        url("IMAGENES_DESARROLLADORES/DESARROLLADORES.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.INICIO_DESARROLLADORES {
+    text-align: center;
+    color: white;
+}
+.INICIO_DESARROLLADORES h1 {
+    font-size: 100px;
+    color: #00AEEF;
+    letter-spacing: 10px;
+    margin-bottom: 20px;
+    text-shadow: 0px 0px 20px rgba(0, 174, 239, 0.7);
+}
+.INICIO_DESARROLLADORES p {
+    font-size: 28px;
+    margin: 0px 300px 40px 300px;
+}
+
+/* ================= DESARROLLADORES ================= */
+.DESARROLLADORES_CONTENIDO{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    background: #050229;
+}
+.DESARROLLADOR_INTEGRANTE{
+    width: 250px;
+    background-color: #100828;
+    border: 2px solid #00f7ff;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0px 0px 15px #00f7ff50;
+}
+.DESARROLLADOR_INTEGRANTE img{
+    width: 100%;
+    border-radius: 10px;
+}
+.DESARROLLADOR_INTEGRANTE h2{
+    margin-top: 15px;
+    color: #00f7ff;
+}
+.DESARROLLADOR_INTEGRANTE p{
+    margin: 15px 0;
+    color: #d6d6d6;
+}
+.DESARROLLADOR_INTEGRANTE button{
+    padding: 10px 20px;
+    cursor: pointer;
+    background: #00f7ff;
+    border: none;
+    border-radius: 8px;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.BOTON_DESARROLLADOR{
+    display: inline-block;
+    padding: 10px 20px;
+    background: #00f7ff;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+/* ================= MODAL ================= */
+.MODAL{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+}
+.MODAL:target{
+    opacity: 1;
+    pointer-events: auto;
+}
+.MODAL_CONTENIDO{
+    width: 400px;
+    background: #100828;
+    border: 2px solid #00f7ff;
+    border-radius: 15px;
+    padding: 25px;
+    position: relative;
+}
+.MODAL_CONTENIDO h2{
+    color: #00f7ff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.MODAL_CONTENIDO input,
+.MODAL_CONTENIDO textarea{
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+.MODAL_CONTENIDO textarea{
+    height: 120px;
+    resize: none;   
+}
+.MODAL_CONTENIDO button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #00f7ff;
+    font-weight: bold;
+}
+.cerrar{
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 30px;
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+/* ================= PIE DE PAGINA ================= */
+.PIE_PAGINA {
+    background-color: #0a0a14;
+    padding: 60px 20px 20px;
+}
+
+.FOOTER {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.footer-top {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.footer-logo {
+    height: 55px;
+    margin-bottom: 12px;
+}
+
+.footer-desc {
+    color: #aaa;
+    font-size: 15px;
+}
+
+.footer-linea {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #00ccff, transparent);
+    margin: 30px 0;
+}
+
+.footer-contenido {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-seccion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.footer-seccion h3 {
+    color: #00ccff;
+    font-size: 16px;
+    margin-bottom: 5px;
+    text-shadow: 0 0 10px #00ccff66;
+}
+
+.footer-seccion a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-seccion a:hover {
+    color: #00ccff;
+    text-shadow: 0 0 8px #00ccff;
+    transform: translateX(4px);
+}
+
+.footer-seccion p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    text-align: center;
+    color: #555;
+    font-size: 13px;
+}

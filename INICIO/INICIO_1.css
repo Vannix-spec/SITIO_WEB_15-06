@@ -1,0 +1,642 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    overflow-x: hidden;
+}
+
+
+/* ================= HEADER ================= */
+.INICIO_1{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    background:#0f0f19;
+    position: fixed;
+    z-index: 1;
+    width:100%;
+}
+
+.INICIO_1 img{
+    height:50px;
+}
+
+.INICIO_1 nav{
+    display:flex;
+    gap:35px;
+}
+.INICIO_1 a,
+.btn-productos{
+    text-decoration:none;
+    background:none;
+    border:none;
+    font-weight: bold;
+    color:white;
+    font-size:18px;
+    font-family:Arial, Helvetica, sans-serif;
+    transition:.3s;
+}
+.INICIO_1 a:hover,
+.btn-productos:hover,
+#menu-productos a:hover{
+    color:#00ccff;
+    text-shadow:0 0 10px #00ccff, 0 0 20px #00ccff;
+}
+
+.contenedor-productos{
+    position:relative;
+}
+
+#menu-productos{
+    display:none;
+    position:absolute;
+    background:#1a1a2e;
+    border-radius:8px;
+    padding:6px;
+    width:130px;
+}
+
+#menu-productos a{
+    display:block;
+    padding:10px 14px;
+    border-radius:6px;
+    font-size:15px;
+}
+
+#menu-productos a:hover{
+    background:#69686811;
+}
+
+/* ================= PORTADA ================= */
+#PORTADA {  
+    height: 900px;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.6)),
+        url("IMAGENES_INICIO/FONDO_PORTADA.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.PORTADA_1 {
+    text-align: center;
+    color: white;
+}
+.PORTADA_1 h1 {
+    font-size: 100px;
+    color: #00AEEF;
+    letter-spacing: 10px;
+    margin-bottom: 20px;
+    text-shadow: 0px 0px 20px rgba(0, 174, 239, 0.7);
+}
+.PORTADA_1 p {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+
+/* ================= RUBRO ================= */
+.RUBRO {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 60px;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.75)),
+        url("IMAGENES_INICIO/FONDO_RUBRO.jpg");
+        background-position: center;
+}
+.CONTENIDO_RUBRO {
+    color: white;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.CONTENIDO_RUBRO h1 {
+    font-size: 35px;
+    color: #00bbff;
+    text-shadow: 0px 0px 15px rgba(0, 174, 239, 0.5);
+}
+
+.CONTENIDO_RUBRO h3 {
+    font-size: 20px;
+    color: white;
+}
+.CONTENIDO_RUBRO p {
+    font-size: 14px;
+    color: white;
+}
+.RUBRO img {
+    width: 600px;
+    border-radius: 30px;
+    box-shadow: 0px 0px 30px rgba(0, 174, 239, 0.3);
+    transition: 0.3s;
+}
+.RUBRO img:hover {
+    width: 650px;
+}
+
+
+/* ================= MISION Y VISION ================= */
+.VISION_MISION{
+    width: 100%;
+    display: flex;
+    gap: 50px;
+    padding: 80px 40px;
+    background-color: #0D0D0D;
+}
+
+.VISION,
+.MISION{
+    width: 50%;
+    background-color: #1A1A1A;
+    border-radius: 25px;
+    padding: 10px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    color: white;
+    transition: 0.5s;
+}
+.VISION{
+    border: 3px solid #00AEEF;
+}
+.MISION{
+    border: 3px solid #8300d4;
+}
+.VISION:hover,
+.MISION:hover{
+    transform: translateY(-10px);
+    box-shadow: 0px 0px 25px rgba(255,255,255,0.2);
+}
+.VISION h2,
+.MISION h2{
+    font-size: 55px;
+}
+.VISION p,
+.MISION p{
+    font-size: 24px;
+    line-height: 1.7;
+}
+
+.VISION img,
+.MISION img{
+    width: 180px;
+}
+
+
+/* ================= DISPOSITIVOS ================= */
+.DISPOSITIVOS_SECCION {
+    background-color: #0D0D0D;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.DISPOSITIVO_BIENVENIDA {
+    color: #00bbff;
+    text-shadow: 0px 0px 15px rgba(0, 174, 239, 0.5);
+    font-size: 50px;
+    padding: 80px 0 40px 0;
+    text-align: center;
+}
+
+.DISPOSITIVOS_INICIO {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.CELULARE,
+.TABLET,
+.LAPTOP,
+.AUDIFONOS {
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+    border-radius: 15px;
+    font-size: 14px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;   
+    align-items: center;
+    text-align: center;
+    gap: 15px;                
+    width: 315px;
+    justify-content: space-between;
+}
+
+.CELULARE { 
+    border: 2px solid #00AEEF; 
+}
+.TABLET { 
+    border: 2px solid #A020F0; 
+}
+.LAPTOP { border: 2px solid #39FF14; 
+}
+.AUDIFONOS { 
+    border: 2px solid #d0ec00; 
+}
+
+.CELULARE img,
+.TABLET img,
+.LAPTOP img,
+.AUDIFONOS img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* ================= VIDEO ================= */
+.VIDEO{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 50px;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.75)),
+        url("https://wallpapers.com/images/hd/tech-background-5xhjqjw6co2bx1u6.jpg");
+        background-position: center;
+}
+.VIDEO h1{
+    font-size: 50px;
+    color: #00AEEF;
+    text-shadow: 0px 0px 15px rgba(0, 174, 239, 0.5);
+}
+
+.VIDEO video{
+    width: 800px;
+    border-radius: 15px;
+}
+
+.VIDEO p{
+    margin-top: 20px;
+    font-size: 20px;
+    color: #ccc;
+}
+
+
+/* ================= CLIENTES ================= */
+.CLIENTES {
+    background: #0D0D0D;
+    padding-top: 60px;
+}
+
+.CLIENTES_TITULO {
+    text-align: center;
+    color: #00ccff;
+    font-size: 50px;
+    text-shadow: 0px 0px 15px rgba(0, 204, 255, 0.5);
+    padding-bottom: 10px;
+}
+.CLIENTES_1{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px 40px;
+    background: #0D0D0D;
+    flex-wrap: wrap;
+}
+.VISITAN,
+.NUETROS_CLIENTES,
+.ELIGEN,
+.TECNOLOGIA,
+.COMPARATIVAS{
+    width: 250px;
+    background: #1A1A1A;
+    color: white;
+    border-radius: 25px;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+    transition: 0.5s;
+}
+
+.VISITAN{
+    border: 3px solid #00AEEF;
+}
+.NUETROS_CLIENTES{
+    border: 3px solid #A020F0;
+}
+.ELIGEN{
+    border: 3px solid #00ff88;
+}
+.TECNOLOGIA{
+    border: 3px solid #ff9900;
+}
+.COMPARATIVAS{
+    border: 3px solid #ff3c78;
+}
+.VISITAN:hover,
+.NUETROS_CLIENTES:hover,
+.ELIGEN:hover,
+.TECNOLOGIA:hover,
+.COMPARATIVAS:hover{
+    transform: translateY(-10px);
+    box-shadow:
+    0px 0px 20px rgba(255,255,255,0.15),
+    0px 0px 40px rgba(0,255,255,0.15);
+}
+.VISITAN h2,
+.NUETROS_CLIENTES h2,
+.ELIGEN h2,
+.TECNOLOGIA h2,
+.COMPARATIVAS h2{
+    font-size: 25px;
+}
+.VISITAN p,
+.NUETROS_CLIENTES p,
+.ELIGEN p,
+.TECNOLOGIA p,
+.COMPARATIVAS p{
+
+    font-size: 15px;
+    line-height: 1.8;
+}
+.VISITAN img,
+.NUETROS_CLIENTES img,
+.ELIGEN img,
+.TECNOLOGIA img,
+.COMPARATIVAS img{
+    width: 130px;
+}
+
+/* ================= PIE DE PAGINA ================= */
+.footer{
+    background:#0a0a14;
+    padding:60px 20px 20px;
+}
+
+.footer img{
+    height:55px;
+    margin-bottom:12px;
+}
+
+.footer p{
+    color:#aaa;
+    font-size:14px;
+}
+
+.linea{
+    height:1px;
+    background:#00b7ff;
+    margin:30px 0;
+}
+
+.contenido{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    text-align:center;
+}
+
+.contenido div{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.contenido h3{
+    color:#00ccff;
+    font-size:16px;
+}
+
+.contenido a{
+    color:#ccc;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.contenido a:hover{
+    color:#00ccff;
+    transform:translateX(4px);
+}
+
+.bottom{
+    text-align:center;
+    color:#555;
+    margin-top:10px;
+}
+
+/* ================= BOTÓN ================= */
+.btn{
+    margin: 50px 0px 0px 0px;
+    padding: 20px 20px;
+    background: #ffffff;
+    color: #000000;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 20px;  
+    transition: 0.3s;  
+}
+
+.btn:hover{
+    background: #000000;
+    color: #ffffff;
+}
+
+/* ================= CELULAR ================= */
+@media (max-width: 768px){
+
+    /* ===== HEADER ===== */
+    .INICIO_1{
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .INICIO_1 p{
+        font-size: 24px;
+    }
+
+    .INICIO_1 nav{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .INICIO_1 a{
+        font-size: 15px;
+    }
+
+    .INICIO_1 img{
+        height: 40px;
+    }
+
+    /* ===== PORTADA ===== */
+    #PORTADA{
+        padding: 220px 20px 200px 0px;
+        height: auto;
+    }
+
+    .PORTADA_1 h1{
+        font-size: 45px;
+        letter-spacing: 4px;
+    }
+
+    .PORTADA_1 p{
+        font-size: 20px;
+    }
+
+    /* ===== BOTÓN ===== */
+    .btn{
+        font-size: 20px;
+        padding: 18px 28px;
+    }
+
+    /* ===== RUBRO ===== */
+    .RUBRO{
+        padding: 60px 20px;
+        gap: 30px;
+    }
+
+    .CONTENIDO_RUBRO h1{
+        font-size: 38px;
+    }
+
+    .CONTENIDO_RUBRO h3{
+        font-size: 22px;
+    }
+
+    .CONTENIDO_RUBRO p{
+        font-size: 18px;
+    }
+
+    .RUBRO img{
+        width: 100%;
+    }
+
+    /* ===== VISIÓN Y MISIÓN ===== */
+    .VISION_MISION{
+        flex-direction: column;
+        align-items: center;
+        padding: 60px 20px;
+    }
+
+    .VISION,
+    .MISION{
+        width: 100%;
+        padding: 40px 25px;
+    }
+
+    .VISION h2,
+    .MISION h2{
+        font-size: 38px;
+    }
+
+    .VISION p,
+    .MISION p{
+        font-size: 18px;
+    }
+
+    .VISION img,
+    .MISION img{
+        width: 120px;
+    }
+
+    /* ===== DISPOSITIVOS ===== */
+    .DISPOSITIVO_BIENVENIDA{
+        font-size: 35px;
+        padding: 60px 20px 30px;
+        text-align: center;
+    }
+
+    .CELULARE,
+    .TABLET,
+    .LAPTOP{
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+        font-size: 20px;
+    }
+
+    .CELULARE img,
+    .TABLET img,
+    .LAPTOP img{
+        width: 100%;
+        border-radius: 25px;
+    }
+
+    /* ===== VIDEO ===== */
+    .VIDEO{
+        padding: 40px 20px;
+    }
+
+    .VIDEO h1{
+        font-size: 35px;
+    }
+
+    .VIDEO video{
+        width: 100%;
+        height: auto;
+    }
+
+    .VIDEO p{
+        font-size: 17px;
+    }
+
+    /* ===== CLIENTES ===== */
+    .CLIENTES{
+        flex-direction: column;
+        align-items: center;
+        padding: 60px 20px;
+    }
+
+    .VISITAN,
+    .NUETROS_CLIENTES,
+    .ELIGEN,
+    .TECNOLOGIA,
+    .COMPARATIVAS{
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .VISITAN h2,
+    .NUETROS_CLIENTES h2,
+    .ELIGEN h2,
+    .TECNOLOGIA h2,
+    .COMPARATIVAS h2{
+        font-size: 28px;
+    }
+
+    /* ===== FOOTER ===== */
+    .FOOTER{
+        width: 100%;
+    }
+
+    .footer-contenido{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-seccion{
+        text-align: center;
+    }
+
+    .footer-seccion a{
+        justify-content: center;
+    }
+}
